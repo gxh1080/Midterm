@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- HTML SETUP: character set, mobile viewport, description, title, CSS link -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A beginner-friendly guide to visiting Miami, Florida.">
+  <title>Visit Miami | A Traveler's Guide</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER with the GRIDDED NAV -->
+  <header>
+    <h1>Visit Miami</h1>
+    <p class="tagline">Sun, culture, and cafecito in the Magic City</p>
+
+    <nav>
+      <ul class="nav-grid">
+        <li><a href="#about">About</a></li>
+        <li><a href="#neighborhoods">Neighborhoods</a></li>
+        <li><a href="#tips">Travel Tips</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ABOUT SECTION (Interactive JS #1: random fact button) -->
+    <section id="about" class="intro">
+      <figure>
+        <img src="images/beach.svg" alt="A sunny Miami beach with a palm tree and umbrella" width="400" height="300">
+        <figcaption>Miami Beach has miles of soft sand and warm, blue water.</figcaption>
+      </figure>
+      <div>
+        <h2>Why Visit Miami?</h2>
+        <p>Miami is known for its beaches, colorful buildings, amazing food, and a mix of cultures from
+          all over Latin America and the Caribbean. It's <span class="highlight">warm almost all year</span>,
+          so there's always something to do outside.</p>
+        <button id="fact-btn" class="btn">Show Me a Miami Fact</button>
+        <p id="fact-text" class="fact-box">Click the button for a fun fact!</p>
+      </div>
+    </section>
+
+    <!-- GRIDDED SECTION #1: neighborhood cards -->
+    <section id="neighborhoods">
+      <h2>Neighborhoods to Explore</h2>
+      <div class="card-grid">
+        <article class="card">
+          <img src="images/art-deco.svg" alt="A pastel pink Art Deco building" width="400" height="300">
+          <h3>South Beach</h3>
+          <p class="card-text">Walk down Ocean Drive to see pastel Art Deco buildings, then relax on the beach.</p>
+        </article>
+        <article class="card">
+          <img src="images/wynwood.svg" alt="A colorful street art mural" width="400" height="300">
+          <h3>Wynwood</h3>
+          <p class="card-text">An outdoor art district full of giant murals, galleries, and cool cafes.</p>
+        </article>
+        <article class="card">
+          <img src="images/cafecito.svg" alt="A small cup of Cuban coffee" width="400" height="300">
+          <h3>Little Havana</h3>
+          <p class="card-text">Try a Cuban cafecito on Calle Ocho and watch the dominoes games at Maximo Gomez Park.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- TAB SECTION (Interactive JS #2: tabs) -->
+    <section id="tips">
+      <h2>Travel Tips</h2>
+      <div class="tab-buttons">
+        <button class="tab-btn active" data-tab="tab-when">When to Go</button>
+        <button class="tab-btn" data-tab="tab-around">Getting Around</button>
+        <button class="tab-btn" data-tab="tab-pack">What to Pack</button>
+      </div>
+
+      <div id="tab-when" class="tab-content active">
+        <h3>Best Time to Visit</h3>
+        <p>November through April is the most comfortable time, with sunny days and less humidity.
+          Summer is very hot, and hurricane season runs from June to November.</p>
+      </div>
+      <div id="tab-around" class="tab-content">
+        <h3>Getting Around</h3>
+        <p>The free Metromover loops around Downtown and Brickell. For the beaches, a rideshare or
+          rental car is usually the easiest option.</p>
+      </div>
+      <div id="tab-pack" class="tab-content">
+        <h3>What to Pack</h3>
+        <p>Bring sunscreen, sunglasses, a swimsuit, light clothing, and an umbrella for quick afternoon rain showers.</p>
+      </div>
+    </section>
+
+    <!-- GRIDDED SECTION #2: image gallery (Interactive JS #3: click to enlarge) -->
+    <section id="gallery">
+      <h2>Photo Gallery</h2>
+      <p>Click any picture to see it bigger.</p>
+      <div class="gallery-grid">
+        <img class="gallery-img" src="images/beach.svg" alt="Miami beach" width="400" height="300">
+        <img class="gallery-img" src="images/art-deco.svg" alt="Art Deco building in South Beach" width="400" height="300">
+        <img class="gallery-img" src="images/sunset.svg" alt="Sunset over the Miami skyline and Biscayne Bay" width="400" height="300">
+        <img class="gallery-img" src="images/wynwood.svg" alt="Wynwood street art" width="400" height="300">
+        <img class="gallery-img" src="images/cafecito.svg" alt="Cuban coffee" width="400" height="300">
+      </div>
+    </section>
+
+    <!-- Lightbox: hidden until a gallery image is clicked -->
+    <div id="lightbox" class="lightbox hidden">
+      <img id="lightbox-img" src="" alt="">
+      <p>Click anywhere to close</p>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Visit Miami Guide &middot; Made by Gaby</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
